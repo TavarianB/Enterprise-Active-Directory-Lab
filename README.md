@@ -131,6 +131,29 @@ Future enhancements planned for this lab include:
 - Add PowerShell automation for administrative tasks
 
 ---
+## Project Documentation
+
+The complete project report is available here:
+
+[Enterprise Active Directory Lab Report](./Documents/Enterprise_AD_Infrastructure.pdf)
+
+---
+
+## Screenshots
+
+### Active Directory Domain Environment
+
+![Active Directory Domain](./Screenshots/Chapter_2_Domain_Controller/P1_CH2_02_ADUC_Domain.png)
+
+### Domain Authentication Validation
+
+![Domain Authentication](./Screenshots/Chapter_3_Client_Deployment/P1_CH3_03_PC01_Domain_Authentication.png)
+
+### DNS Validation
+
+![DNS Validation](./Screenshots/Chapter_3_Client_Deployment/P1_CH3_04_PC01_DNS_Validation.png)
+
+---
 ## Repository Structure
 
 ```
