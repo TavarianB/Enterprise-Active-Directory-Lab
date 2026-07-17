@@ -169,7 +169,6 @@ Enterprise-Active-Directory-Lab/
     ├── CH2/
     ├── CH3/
     ├── CH4/
-    └── Network_Diagram.png
 ```
 
 ---
